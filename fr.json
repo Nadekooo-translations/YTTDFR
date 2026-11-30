@@ -16914,7 +16914,7 @@
             "\\.\"Sara... Tu as l'air si sérieuse !\n Je vais te répondre...!\"",
             "\\.\"En y repensant, je ne me suis jamais\n vraiment présentée, n'est-ce pas ?\"",
             "\\.\"Je suis l'Obstructeur \\C[2]Maple\\C[0].\n Mais pour l'instant, je suis ton interlocutrice.\"",
-            "\\.\"Je le savais, c'est toi le...!\n ... Euh, alors, tu t'appelles Maple ?\"",
+            "\\.\"Je le savais, c'est toi l'Obs...!\n ... Euh, alors, tu t'appelles Maple ?\"",
             "\\.\"Oui ! Ça me fait plaisir que tu\n m'appelles par mon prénom, Ranmaru.\"",
             "\\.\"Tiens, vous deux, est-ce que vous...\"",
             "\\.\"... Voulez que je vous parle d'Hiyori ?\"",
@@ -23926,17 +23926,17 @@
             "\\C[3][Livres Verts]\nLes livres verts de la bibliothèque.\nIls parlent de la poupée la plus forte, Maple.",
             "\\.\\C[6]Salut la compagnie ! C'est bibi !\nChers participants nationaux du Jeu Mortel,\nvous qui êtes si troublés par les Obstructeurs,\nje vous apporte de bonnes nouvelles !",
             "\\.\\C[6]Eh oui, mesdames et messieurs ! \nAujourd'hui, je vous dévoile la faiblesse de Maple,\nla plus forte des poupées parmi les Obstructeurs !",
-            "\\.\\C[6]C'est le petit espace dans son dos !\nSouvenez-vous-en, et vous pourrez fanfaronner : \n« Les Obstructeurs, on les mange au p'tit-déj ! »",
+            "\\.\\C[6]C'est le petit espace dans son dos !\nSouvenez-vous-en, et vous pourrez fanfaronner : \n« Les Obstructeurs, même pas peur ! »",
             null,
             null,
+            "\\.\\C[6]Savoir, c'est déjà la moitié du chemin !\nSouvenez-vous-en, et vous pourrez fanfaronner :\n« Les Obstructeurs, on connaît par cœur ! »",
             null,
             null,
-            null,
-            null,
+            "\\.\\C[6]Veillez à la chouchouter en délicatesse !\nSouvenez-vous-en, et vous pourrez fanfaronner :\n« Pour les Obstructeurs, c'est nous les meilleurs ! »",
             "Un livre vert trouvé dans la salle de classe.\nSur la quatrième de couverture, on peut lire :\n« Merci de rendre ce livre dans les délais ».",
             "\\.\\C[6]Salut la compagnie ! C'est bibi !\nChers participants nationaux du Jeu Mortel,\nvous qui êtes si troublés par les Obstructeurs,\nje vous apporte de bonnes nouvelles !",
             "\\.\\C[6]Eh oui, mesdames et messieurs ! \nAujourd'hui, je vous dévoile la faiblesse de Maple,\nla plus forte des poupées parmi les Obstructeurs !",
-            "\\.\\C[6]C'est le petit espace dans son dos !\nSouvenez-vous-en, et vous pourrez fanfaronner : \n« Les Obstructeurs, on les mange au p'tit-déj ! »",
+            "\\.\\C[6]C'est le petit espace dans son dos !\nSouvenez-vous-en, et vous pourrez fanfaronner : \n« Les Obstructeurs, même pas peur ! »",
             "\\C[3][Talkie-walkie]\nUn appareil de communication à batterie.\nDevrait fonctionner si les deux sont proches.",
             "\\C[3][Magnétophone]\nUn magnétophone, apparemment utilisé lors d'une\nPremière Épreuve. Il donne des instructions sur la\ncoopération avec un partenaire.",
             "\\C[5]\"... Début de la Première Épreuve.\"",
@@ -25503,13 +25503,13 @@
             "\"Il est même possible que ça ouvre les cercueils...\"",
             "\"Ouaip. Ça vaut le coup d'y jeter un oeil, non ?\"",
             "\"Mais oui ! Bonne mémoire !\"",
-            "\"Hmpf... T'as l'air sacrément présomptueux...!\"",
+            "\"Hmpf... Tu m'as l'air sacrément présomptueux...!\"",
             "\\.\"Vaut mieux qu'on aille vérifier ça, j'imagine...\"",
             "\"S'il te plaît, Keiji... tiens bon.\"",
             "\"Je compte sur toi, partenaire.\""
         ],
         "1402-0-choice": [
-            null,
+            "Lire le tome 1\nLire le tome 2\nLire le tome 3\nAnnuler",
             null,
             "Écouter l'enregistrement\nAnnuler"
         ],
@@ -25867,7 +25867,7 @@
             "\"Ça te va ?\n Arrête de pleurer maintenant, c'est chiant.\"",
             "\"Tes paroles sont froides, mais tu es gentil...\n Tout comme Hiyori... Tu es gentil...\"",
             "\"Ne me mets pas dans le même sac que lui...\"",
-            "\"Tu me le rends...? Merci, Ranmaru...\"",
+            "\"Tu me la rends...? Merci, Ranmaru...\"",
             "\\.\\C[3]La tristesse de Maple s'est un peu atténuée.",
             "\"H-Hum... désolé pour ça...\n Courage, d'accord ?\"",
             "\"Tu es si gentil, Ranmaru... Avant, je te détestais,\n mais j'ai un peu changé d'avis...\"",
@@ -25927,7 +25927,7 @@
             "\\.\\C[10]\\SP[12]\"Fuyez, tout le monde...\"",
             "\\{\\C[10]\"Assez !!\"",
             "\\.\\C[10]\"Si vous ne me le rendez pas, je vais tous vous tuer !!\"",
-            "\\.\\C[10]\"Vous allez mourir en regrettant de m'avoir enlevé Hiyori !!\"",
+            "\\.\\C[10]\"Vous allez mourir en regrettant\n de m'avoir enlevé Hiyori !!\"",
             "\"Aïe aïe aïe !! On ne peut pas...!!\"",
             "\\.\"Tch ! Reprends-toi, espèce de...!\""
         ],
@@ -36888,14 +36888,14 @@
             "\\.\"Ne pourrait-on pas dire que tu es\n terriblement humain en ce moment ?\"",
             "\\.\"...\"",
             "\\.\"Alors... ne laisse pas de\n telles futilités t'attrister.\"",
-            "\\.\"Puisque tu es en vie... !\n Ranmaru Kageyama !\"",
+            "\\.\"Puisque tu es vivant...!\n Ranmaru Kageyama !\"",
             "\\.\"...!!\"",
             "\\.\"Reko...\"",
             "\\.\"...\r\n ...\r\n ...\"",
             "\\.\"Alors arrête de faire ta mauviette et bouge-toi.\"",
             "\\.\"Alice...\"",
             "\\.\"...\n ...\n ...\"",
-            "\\.\"... Lève-toi donc. Nous n’avons pas le temps.\"",
+            "\\.\"... Lève-toi donc. Nous n'avons que peu de temps.\"",
             "\\.\"...\"",
             "\\.\"Tu peux te lever, Ranmaru...?\"",
             "\\.\"Hé... Peux-tu te relever, Ranmaru...?\"",
@@ -37369,7 +37369,7 @@
             "\"Ghh...! À bien y réfléchir... la clé, c'est\n sûrement l'empreinte de \\N[4] !\"",
             "\\.\"On n'en sait rien, pour l'instant, miaou !\n Laissons d'abord gorille musclé et les autres\n qui sont au cimetière essayer, ouaf !\"",
             "\\.\"Non, Q-taro est gravement blessé.\n Il n'est pas en capacité de se déplacer...\"",
-            "\\.\"Maintenant que j'y pense, il est possible qu'une\n trousse de premier secours pouvant soigner sa\n blessure se trouve dans le \\C[2]bureau\\C[0]...\"",
+            "\\.\"Maintenant que j'y pense, il est possible qu'un\n kit de premier secours pouvant soigner sa\n blessure se trouve au \\C[2]bureau\\C[0]...\"",
             "\\.\"Miaou ?! Vraiment, costard-binocles ?!\"",
             "\\.\"Eh bien, j'ai travaillé dans une entreprise\n d'équipement médical, alors...\"",
             "\\.\\C[4](Le \\C[2]bureau\\C[4]... Allons vérifier.)",
@@ -37565,7 +37565,7 @@
             "\\C[3]Les étagères débordent de documents\net de produits médicaux."
         ],
         "35-2-message": [
-            "\\C[3]Les étagères débordent de documents et produits médicaux.",
+            "\\C[3]Les étagères débordent de documents\n et de produits médicaux.",
             "\\.\"Il y a bel et bien des médicaments ici...!\"",
             "\"Ouf, tant mieux...\n Prenons tout ce qui pourrait servir.\"",
             "\\.\"Je vais vous aider, miaou !\"",
@@ -38055,7 +38055,7 @@
             "\\.\"... Bon, lis-le, d'accord ?\"",
             "\\.\\C[6]Salut la compagnie ! C'est bibi !\nChers participants nationaux du Jeu Mortel,\nvous qui êtes si troublés par les Obstructeurs,\nje vous apporte de bonnes nouvelles !",
             "\\.\\C[6]Eh oui, mesdames et messieurs ! \nAujourd'hui, je vous dévoile la faiblesse de Maple,\nla plus forte des poupées parmi les Obstructeurs !",
-            "\\.\\C[6]C'est le petit espace dans son dos !\nSouvenez-vous-en, et vous pourrez fanfaronner : \n« Les Obstructeurs, on les mange au p'tit-déj ! »",
+            "\\.\\C[6]C'est le petit espace dans son dos !\nSouvenez-vous-en, et vous pourrez fanfaronner : \n« Les Obstructeurs, même pas peur ! »",
             "\\.\\C[4](La faiblesse d'un des Obstructeurs...?)",
             "\"Sa façon d'écrire est insupportable, mais faut\n avouer que c’est une info bien utile.\"",
             "\\.\\C[4](Ouais, c’est pas faux...\n Mais bon, « l'Obstructeur le plus fort »...\n J'espère qu'on ne tombera jamais dessus...)"
@@ -39460,7 +39460,7 @@
             "\\.\"Quelle misère... Je suis... abjecte...\"",
             "\\.\"...\n ...\n ...\"",
             "\\.\"Ça change rien du tout...\"",
-            "\\.\"Si j'étais à ta place... J'aurais fait la même.\"",
+            "\\.\"Si j'étais à ta place... j'aurais fait la même chose.\"",
             "\\.\"J'en ai juste... pas eu l'occase.\"",
             "\\.\\C[3]Nous sommes tous... pareils.",
             "\\.\\C[3]Nos cœurs ont été réduits en bouillie.",
@@ -39492,7 +39492,7 @@
             "\\.\\C[4](Ranmaru...!)",
             "\"... Ne les laisse pas t'embrigader, Sara.\"",
             "\\.\\C[4](...?!)",
-            "\\.\"... Allô la lune ? Ici la terre !\n Non, mais, qu'est-ce que tu déblatères, là ?\"",
+            "\\.\"... Allô ? Qu'est-ce que tu déblatères, là ?\"",
             "\\.\"Écoutez-moi, tous...\"",
             "\\.\"...\"",
             "\\.\"...\"",
@@ -39527,7 +39527,7 @@
             "\\.\"...\n ...\n ...\"",
             "\\.\"... Ça ne te frustre pas, toi ?\"",
             "\\.\"Ça te fait rien qu'on soit les\n joujous de \\N[4], hein...?!!\"",
-            "\\.\"D'abord, il nous tue ! Après, il nous ressuscite,\n pour ensuite nous enchaîner avec ses colliers !!",
+            "\\.\"D'abord, il nous tue ! Après, il nous ressuscite,\n pour se servir de nous à l'aide de ses colliers !!\"",
             "\\.\"On n'a même pas bougé le petit doigt alors que Sara\n et les autres se battaient corps et âme !\"",
             "\\.\"On a si peur de crever...\n qu'on tente même pas de lui résister !\"",
             "\\.\"Tout ça pour nous faire mener à la baguette...\n tels de vulgaires instrumentistes...\"",
@@ -39545,7 +39545,7 @@
             "\"Je vous confirme qu'il a un moyen de le sauver...\"",
             "\"Même moi, je ne pourrais mentir lors\n d'une négociation, vous voyez.\"",
             "\\.\"Tu le jures ?! En tant que Maître d'Étage ?!\"",
-            "\\.\"Et puisque tu es un Maître d'Étage, tu le jures ?!\"",
+            "\\.\"Et en tant que Maître d'Étage, tu le jures, oui ?!\"",
             "\\.\"Mais bon, vous savez...\n Je pense que ce sera trop difficile\n pour des gens comme vous.\"",
             "\\.\"Je suis sûr et certain que Keiji va mourir...\"",
             "\\.\"... J'en suis vraiment impatient. Ahaha...\"",
@@ -39563,7 +39563,7 @@
             "\\.\"Tout à l'heure...\n un rideau métallique a condamné l'entrée...!\"",
             "\\.\"... C’était nous.\"",
             "\\.\\C[3]Nous avons tout expliqué à Hinako.\\|",
-            "\"Vous... avez désactivé l'appairage...?!\"",
+            "\"Vous... avez désactivé l'appariement...?!\"",
             "\\.\"... Ouaip. C’est vrai.\"",
             "\\.\"...\n ...\n ...\"",
             "\\.\"Hé... Hinako, Kurumada...\"",
@@ -39922,7 +39922,7 @@
             "\"Désolé... j'peux pas bouger tout d'suite.\n Remplace-moi pour l'instant, OK, Sara...?\"",
             "\\.\\C[4](Il a l'air en souffrance...\n Je veux qu'il reçoive des soins appropriés...)",
             "\\.\\C[4](Il a l'air en souffrance...)",
-            "\\.\"On a trouvé une trousse de premiers secours.\n Montre-nous de nouveau ta blessure.\"",
+            "\\.\"On a trouvé un kit de premiers secours.\n Montre-nous de nouveau ta blessure.\"",
             "\\.\"T’es sérieuse ?!\n Aïe-aïe-aïe...!\"",
             "\\.\"Arrête ça ! Tu ne devrais pas bouger...\"",
             "\\.\"Écoute, ne bouge pas...\"",
@@ -40046,7 +40046,7 @@
             "\"À ce rythme-là, Keiji va vraiment se faire exécuter !\"",
             "\"... Eh bah. Je ne m'attendais vraiment pas\n à ce qu'il déchire le formulaire...\"",
             "\"On parle de \\N[4], quand même...\n La limite de temps doit être vraiment serrée.\"",
-            "\\.\"Heh... Faisons en sorte de dépasser ses attentes.\""
+            "\\.\"Héhé... Faisons en sorte de surpasser ses attentes.\""
         ],
         "81-1-message": [
             "\"Hmpf... On y est pour rien...\"",
@@ -41904,7 +41904,7 @@
             "\\.\\C[4](Même avec juste un nom...\n Quelqu'un me vient à l'esprit.)",
             "\\C[4](Cette fille dans la \\C[2]Salle de Discussion\\C[4]...)",
             "\\.\\C[4](Elle n'avait pas l'air d'un\n Obstructeur violent, mais...)",
-            "\\C[4](Je suppose... qu'il ne nous reste plus qu'à aller voir.)"
+            "\\C[4](Je suppose... qu'on doit juste aller voir.)"
         ],
         "4-2-choice": [
             "Insérer dans l'espace\nAnnuler"
@@ -42125,7 +42125,8 @@
         ],
         "49-1-message": [
             "\"Nnghh...!\"",
-            "\\.\"Qu'est-ce que vous faites ?! Dépêchez-vous !\""
+            "\\.\"Qu'est-ce que vous faites ?! Dépêchez-vous !\"",
+            "\\.\"A-Attendez, tout le monde !\n Q-taro est blessé...!\""
         ]
     },
     "map207": {
@@ -42252,7 +42253,24 @@
             "\\.\\C[4](Elle agit encore de manière étrange...!)",
             "\\.\"Je vais vous tuer...! Non...!!\"",
             "\\.\"Fuyez, tout le monde...!!\"",
-            "\\.\"C'est foutu ! On peut pas s'enfuir...!!\""
+            "\\.\"C'est foutu ! On peut pas s'enfuir...!!\"",
+            null,
+            "\"T'en a rien à foutre, en fait !\n J'vais te démolir !!\"",
+            "\\.\"I-Imbécile ! Dégage de là !!\"",
+            "\\.\"Fais pas ta poule mouillée !\n Ses attaques viennent de son dos !\"",
+            "\\.\"Tant que je suis proche, elles valent que dalle !\"",
+            "\\.\"J'vais bousiller ta sale tête...!!\"",
+            "\\.\"Gah...\"",
+            "\"Ahh !! Kurumada !!\"",
+            "\"Kurumada...!!\"",
+            "\\.\"OooOooOOOoo...!! AaaAAaAAAaaaAA...!!\"",
+            "\\.\"Courez  ! À l'étage 5 !!\"",
+            "\\.\"...!!\"",
+            "\\.\"Attrape mon épaule, Kurumada !!\"",
+            "\\.\"Ghuh...!!\"",
+            "\\.\"Dépêchez...!!! OuaaAAaAAAAAaaah...!!\"",
+            "\"T'en a rien à foutre, en fait !\n J'vais te démolir !!\"",
+            "\\.\"I-Imbécile ! Dégage de là !!\""
         ],
         "7-2-message": [
             "\\C[3]Une commode compacte."
@@ -43067,7 +43085,10 @@
             "灯ろう": "Lanterne",
             "何かのメモ": "Note",
             "救急キット": "Kit de Premier Secours",
-            "ランクアップパーツ": "Pièces d'Amélioration"
+            "ランクアップパーツ": "Pièces d'Amélioration",
+            "トランシーバー": "Talkie-walkie",
+            "ボイスレコーダー": "Magnétophone",
+            "IDカード": "Carte d'identité"
         },
         "999": {
             "開いてる": "ouvert",
@@ -47091,7 +47112,7 @@
             "\\.\"Hmm... Faut que ce soit un nom bien viril,\n sur lequel on peut compter ! Gahahaha !\"",
             "\\.\\C[3]Sortez-moi de ces ténèbres... tout de suite...",
             "\\.\"Laissez-moi sortir...!!\"",
-            "\\.\"SORTEZ-MOI D'ICIII...!!\"",
+            "\\.\"Sortez-moi d'ici...!!\"",
             "\\.\\C[10]\"Allons, allons... Du calme, Keiji...\"",
             "\\.\"... Urgh...\"",
             "\\.\\C[10]\"N'aie pas si vite recours à la violence.\n Je pensais t'avoir déjà inculqué ça...?\"",
@@ -47199,13 +47220,16 @@
         ]
     },
     "items-195": {
-        "description": "Une carte d’identité sur laquelle figure le visage de\n\\N[4] (de son vrai nom Sou Hiyori)."
+        "description": "Une carte d’identité sur laquelle figure le visage de\n\\N[4] (de son vrai nom Sou Hiyori).",
+        "name": "\\I[20]Carte d'identité"
     },
     "items-197": {
-        "description": "Une carte d’identité sur laquelle figure le visage de\n\\N[4] (de son vrai nom Sou Hiyori)."
+        "description": "Une carte d’identité sur laquelle figure le visage de\n\\N[4] (de son vrai nom Sou Hiyori).",
+        "name": "\\I[21]Carte d'identité"
     },
     "items-183": {
-        "description": "Un magnétophone, apparemment utilisé lors d'une\nPremière Épreuve. Il donne des instructions sur la\ncoopération avec un partenaire."
+        "description": "Un magnétophone, apparemment utilisé lors d'une\nPremière Épreuve. Il donne des instructions sur la\ncoopération avec un partenaire.",
+        "name": "\\I[18]Magnétophone"
     },
     "actors-1": {
         "name": "Sara Chidouin"
@@ -47214,5 +47238,23 @@
         "2-1-message": [
             "\\C[3]Le collier de Ranmaru émet un signal sonore d'alerte."
         ]
+    },
+    "items-182": {
+        "name": "Talkie-walkie"
+    },
+    "items-181": {
+        "name": "\\I[17]Talkie-walkie"
+    },
+    "items-184": {
+        "name": "Magnétophone"
+    },
+    "items-198": {
+        "name": "\\I[22]Kit de Premier Secours"
+    },
+    "items-199": {
+        "name": "Kit de Premier Secours"
+    },
+    "items-196": {
+        "name": "Carte d'identité"
     }
 }
