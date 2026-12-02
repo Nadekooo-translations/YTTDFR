@@ -627,7 +627,9 @@
         "itemdesc192": "Une petite lanterne avec un interrupteur.\\nQue pourrait-il se passer quand tu l'allumes ?",
         "itemdesc194": "Une note imprimée.\\nOn peut y lire : « Début de la partie : Bleu 1, Rouge 6, Jaune 0 »",
         "itemdesc203": "Matériel nécessaire à la peinture à l'aquarelle,\\ntrouvé dans la Salle de Discussion.",
-        "name_メイプル": "Maple"
+        "name_メイプル": "Maple",
+        "itemdesc182": "Un appareil de communication à batterie.\\nDevrait fonctionner si les deux sont suffisamment proches.",
+        "itemdesc199": "Contient le matériel nécessaire au traitement des blessures."
     },
     "items-16": {
         "name": "??????????????",
@@ -23927,8 +23929,8 @@
             "\\.\\C[6]Salut la compagnie ! C'est bibi !\nChers participants nationaux du Jeu Mortel,\nvous qui êtes si troublés par les Obstructeurs,\nje vous apporte de bonnes nouvelles !",
             "\\.\\C[6]Eh oui, mesdames et messieurs ! \nAujourd'hui, je vous dévoile la faiblesse de Maple,\nla plus forte des poupées parmi les Obstructeurs !",
             "\\.\\C[6]C'est le petit espace dans son dos !\nSouvenez-vous-en, et vous pourrez fanfaronner : \n« Les Obstructeurs, même pas peur ! »",
-            null,
-            null,
+            "\\C[6]News de dernière minute ! Une nouvelle faiblesse a été\ndécouverte à propos de la poupée la plus forte, Maple !",
+            "\\.\\C[6]La clé, c'est le lien entre les émotions\net les couleurs ! Rouge, c'est la colère,\nbleu, la tristesse, et jaune, la joie ! WOW !",
             "\\.\\C[6]Savoir, c'est déjà la moitié du chemin !\nSouvenez-vous-en, et vous pourrez fanfaronner :\n« Les Obstructeurs, on connaît par cœur ! »",
             "\\C[6]Le secret est dévoilé ! La faiblesse jusque-là inconnue\nau bataillon de la poupée la plus puissante, Maple,\nest révélée au grand jour !",
             "\\.\\C[6]« Quand elle est heureuse, amusez-vous ensemble ! »\n« Quand elle est en colère, écoutez-la ! »\n« Quand elle est triste, soyez gentils ! »",
@@ -23937,7 +23939,7 @@
             "\\.\\C[6]Salut la compagnie ! C'est bibi !\nChers participants nationaux du Jeu Mortel,\nvous qui êtes si troublés par les Obstructeurs,\nje vous apporte de bonnes nouvelles !",
             "\\.\\C[6]Eh oui, mesdames et messieurs ! \nAujourd'hui, je vous dévoile la faiblesse de Maple,\nla plus forte des poupées parmi les Obstructeurs !",
             "\\.\\C[6]C'est le petit espace dans son dos !\nSouvenez-vous-en, et vous pourrez fanfaronner : \n« Les Obstructeurs, même pas peur ! »",
-            "\\C[3][Talkie-walkie]\nUn appareil de communication à batterie.\nDevrait fonctionner si les deux sont proches.",
+            "\\C[3][Talkie-walkie]\nUn appareil de communication à batterie.\nDevrait fonctionner si les deux sont\nsuffisamment proches.",
             "\\C[3][Magnétophone]\nUn magnétophone, apparemment utilisé lors d'une\nPremière Épreuve. Il donne des instructions sur la\ncoopération avec un partenaire.",
             "\\C[5]\"... Début de la Première Épreuve.\"",
             "\\.\\C[5]\"Vous avez 5 minutes. Si vous ne vous échappez\n pas à temps, vous perdrez la vie.\"",
@@ -42126,7 +42128,8 @@
         "49-1-message": [
             "\"Nnghh...!\"",
             "\\.\"Qu'est-ce que vous faites ?! Dépêchez-vous !\"",
-            "\\.\"A-Attendez, tout le monde !\n Q-taro est blessé...!\""
+            "\\.\"A-Attendez, tout le monde !\n Q-taro est blessé...!\"",
+            "\\.\"Reko...! Désolé, mais j'ai besoin de ton épaule !!\""
         ]
     },
     "map207": {
@@ -42253,8 +42256,8 @@
             "\\.\\C[4](Elle agit encore de manière étrange...!)",
             "\\.\"Je vais vous tuer...! Non...!!\"",
             "\\.\"Fuyez, tout le monde...!!\"",
-            "\\.\"C'est foutu ! On peut pas s'enfuir...!!\"",
-            null,
+            "\\.\"C'est foutu ! On ne peut pas s'enfuir...!!\"",
+            "\\.\"Merde...! J'en ai marre de ces conneries !!\"",
             "\"T'en a rien à foutre, en fait !\n J'vais te démolir !!\"",
             "\\.\"I-Imbécile ! Dégage de là !!\"",
             "\\.\"Fais pas ta poule mouillée !\n Ses attaques viennent de son dos !\"",
@@ -42264,7 +42267,7 @@
             "\"Ahh !! Kurumada !!\"",
             "\"Kurumada...!!\"",
             "\\.\"OooOooOOOoo...!! AaaAAaAAAaaaAA...!!\"",
-            "\\.\"Courez  ! À l'étage 5 !!\"",
+            "\\.\"Courez ! À l'étage 5 !!\"",
             "\\.\"...!!\"",
             "\\.\"Attrape mon épaule, Kurumada !!\"",
             "\\.\"Ghuh...!!\"",
@@ -47256,13 +47259,15 @@
         "name": "Talkie-walkie"
     },
     "items-181": {
-        "name": "\\I[17]Talkie-walkie"
+        "name": "\\I[17]Talkie-walkie",
+        "description": "Un appareil de communication à batterie.\nDevrait fonctionner si les deux sont\nsuffisamment proches."
     },
     "items-184": {
         "name": "Magnétophone"
     },
     "items-198": {
-        "name": "\\I[22]Kit de Premier Secours"
+        "name": "\\I[22]Kit de Premier Secours",
+        "description": "Contient le matériel nécessaire\nau traitement des blessures."
     },
     "items-199": {
         "name": "Kit de Premier Secours"
