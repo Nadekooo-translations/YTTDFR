@@ -42130,9 +42130,11 @@
             "\\.\"Qu'est-ce que vous faites ?! Dépêchez-vous !\"",
             "\\.\"A-Attendez, tout le monde !\n Q-taro est blessé...!\"",
             "\\.\"Reko...! Désolé, mais j'ai besoin de ton épaule !!\"",
-            null,
-            null,
-            "\\.\"Alice...! Désolé, mais j'ai besoin de ton épaule !!\""
+            "\\.\"Compris ! Accroche-toi bien !\"",
+            "\\.\\C[3]Q-taro a posé Kurumada sur l'épaule de Reko.",
+            "\\.\"Alice...! Désolé, mais j'ai besoin de ton épaule !!\"",
+            "\\.\"Euh ?! Bon, si tu le dis !! \n Vas-y, accroche-toi !\"",
+            "\\.\\C[3]Q-taro a posé Kurumada sur l'épaule d'Alice."
         ]
     },
     "map207": {
