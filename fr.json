@@ -42129,7 +42129,10 @@
             "\"Nnghh...!\"",
             "\\.\"Qu'est-ce que vous faites ?! Dépêchez-vous !\"",
             "\\.\"A-Attendez, tout le monde !\n Q-taro est blessé...!\"",
-            "\\.\"Reko...! Désolé, mais j'ai besoin de ton épaule !!\""
+            "\\.\"Reko...! Désolé, mais j'ai besoin de ton épaule !!\"",
+            null,
+            null,
+            "\\.\"Alice...! Désolé, mais j'ai besoin de ton épaule !!\""
         ]
     },
     "map207": {
