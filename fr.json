@@ -42139,7 +42139,18 @@
             "\\.\"Allez, filez...! Partez devant, les gars !!\"",
             "\\.\"Q-taro ?!\"",
             "\"D'accord...!\"",
-            "\\.\"M-Mais...?! Grande sœur Sara !!\""
+            "\\.\"M-Mais...?! Grande sœur Sara !!\"",
+            "\\.\"Héhé... J'savais bien que tu comprenais vite.\"",
+            "\\.\"On va sauver Keiji pour de bon !! Compris ?!\"",
+            "\"Qu'est-ce que tu racontes ?! Allez, lève-toi !!\"",
+            "\\.\"J'vous ai dit de filer...!\n Ça sert à quoi d'me mettre en danger, sinon ?!\"",
+            "\\.\"On va sauver Keiji, pas vrai?!\n On s'attendait bien à c'genre de danger, non ?!\"",
+            "\\.\"...!!\"",
+            "\\.\"O-Oh non...\"",
+            "\\.\"Je vais protéger Q-taro ! Allez, tout le monde...!\""
+        ],
+        "49-1-choice": [
+            "Compris !\nQu'est-ce que tu dis ?!"
         ]
     },
     "map207": {
