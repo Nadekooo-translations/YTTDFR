@@ -36501,7 +36501,7 @@
             "\\.\\C[4](Comment puis-je mieux examiner cette pièce ?)"
         ],
         "60-1-message": [
-            null,
+            "\\C[3]Il y a un passage sombre derrière les casiers.",
             "\\.\\C[4](...\n ...\n ...)",
             null,
             null,
@@ -36526,7 +36526,12 @@
             "\\.\"Pardonnez-moi, Gin...!!\"",
             "\"P-Pose-moi par terre, ouaf !\n Costard-binocles !!\"",
             "\\.\"Courez, tout le monde ! Vers l'ascenseur...!\"",
-            "\\.\"Gorille musclé... !\\.\\. M. Q-tarooooo !!\\.\\."
+            "\\.\"Gorille musclé...!\\.\\. M. Q-tarooooo !!\"\\.\\.",
+            "\\.\"Alors tu dois croire en lui, Gin...!\"",
+            "\\.\"G... Grande sœur Sara...!\"",
+            "\\.\\C[3]J'ai... attrapé Gin alors qu'il essayait de repartir.",
+            "\\.\\C[4](Gin... C'est ma seule option...!)",
+            "\\.\"Ouaaah...!!\""
         ]
     },
     "map199": {
