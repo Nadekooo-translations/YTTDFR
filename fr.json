@@ -37299,12 +37299,18 @@
             null,
             null,
             null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            "\\C[4](Keiji...!)"
+            "\"Vous pouvez gérer tous les cercueils\n en même temps. Qu'allez-vous faire ?\"",
+            "\"Si on les ouvre... on pourra sauver Keiji !\"",
+            "\\C[3]Il n'y pas besoin d'hésiter.",
+            "\\.\\C[3]Nous nous sommes tous mis en danger\net avons été blessés à cause de cela.",
+            "\\.\\C[3]Si cela ne fonctionne pas... \nalors personne ne pourra être sauvé...",
+            "\\C[4](Keiji...!)",
+            "\"Tous les cercueils ont été ouverts !\"",
+            "\"Si on les ouvre... on pourra sauver Keiji !\"",
+            "\"Mais... tu es sûre ?! Maple est en train\n de tout saccager à l'étage du dessous !\"",
+            "\"Attends un peu.\n Maple est en train de tout saccager\n à l'étage du dessous !\"",
+            "\\.\"Est-ce qu'on ferme le rideau ?\n Au moins, ça rendra le cimetière plus sûr...\"",
+            "\\.\"Il suffit de fermer le rideau.\n Ainsi, le cimetière sera sécurisé.\""
         ],
         "88-3-message": [
             "\\C[3]L'écran affiche « Système de Contrôle des Cercueils ».",
@@ -37422,7 +37428,16 @@
             "\\C[5][Sécurité des Dispositifs]\n\\C[5]Niveau 0 ... \\C[3]Déverrouillé\n\\C[5]Niveau 1 ... \\C[3]Déverrouillé\n\\C[5]Niveau 2 ... \\C[10]Verrouillé",
             "\\.\\C[4](Nous avons besoin de la carte d’identité\n pour désactiver le niveau 2...)",
             "\\C[4](Si nous utilisons ceci...!)",
-            "\\C[6]Authentification par carte d’identité réussie."
+            "\\C[6]Authentification par carte d’identité réussie.",
+            "\\.\\C[4](Super ! C'était bien la vraie carte...!!)",
+            "\\C[4](Hein...?)",
+            "\\.\"Hé ! Où sont passées les images\n des caméras de sécurité ?!\"",
+            "\\.\"Qu'est-ce qui se passe ?!\"",
+            "\\.\"Qu'est-ce que c'est...?!\"",
+            "\\.\"Mais... les autres machines fonctionnent.\n Il n'y a aucun problème.\"",
+            "\\.\"Mais... les autres machines fonctionnent !\n Tout va bien !\"",
+            "\\.\"Attends un peu... Les autres machines fonctionnent\n toujours. Pas de problème.\"",
+            "\\.\\C[4](Donc, seules les images de vidéosurveillance\n ont disparu...?)"
         ],
         "93-5-message": [
             "\\C[5][Sécurité des Dispositifs]\n\\C[5]Niveau 0 ... \\C[3]Déverrouillé\n\\C[5]Niveau 1 ... \\C[3]Déverrouillé\n\\C[5]Niveau 2 ... \\C[3]Déverrouillé",
@@ -37467,6 +37482,18 @@
         ],
         "89-5-choice": [
             "Au poste de police\nÀ la salle de classe\nÀ la bibliothèque\nDans les vestiaires"
+        ],
+        "88-5-choice": [
+            "Commandes du rideau\nCommandes des cercueils\nAnnuler",
+            "Ouvrir\nFermer\nAnnuler",
+            "Ouvrir\nAnnuler"
+        ],
+        "88-6-message": [
+            "\\C[3]L'écran affiche « Système de Contrôle des Cercueils ».",
+            "\"Quelle fonction souhaitez-vous ?\"",
+            "\"Le rideau est actuellement \\C[2]\\V[999]\\C[0].\n Que comptez-vous faire ?\"",
+            "\\C[4](Non... Si je l'ouvre, il y a un risque que\n Keiji soit attaqué par Maple...)",
+            "\"C'est déjà ouvert !\""
         ]
     },
     "map201": {
