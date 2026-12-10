@@ -36537,15 +36537,15 @@
     "map199": {
         "2-6-message": [
             "\"...\n ...\n ...\"",
-            null,
-            null,
-            null,
-            null,
+            "\\.\"Alors maintenant...\n les cercueils sont ouverts, c'est ça ?\"",
+            "\\C[4](Ils devraient l'être... mais...)",
+            "\"On ne voit pas les caméras,\n alors qui sait...\"",
+            "\"Les images des caméras ont disparu,\n alors... qui sait...\"",
             "\\.\"...\n ...\n ...\"",
-            null,
-            null,
-            null,
-            null,
+            "\"Ouah...?!\"",
+            "\"Q-Qu'est-ce que...?!\"",
+            "\"Ce sont...!\"",
+            "\"Les vidéos des victimes...!\"",
             null,
             null,
             null,
@@ -37434,7 +37434,7 @@
             "\\.\"Hé ! Où sont passées les images\n des caméras de sécurité ?!\"",
             "\\.\"Qu'est-ce qui se passe ?!\"",
             "\\.\"Qu'est-ce que c'est...?!\"",
-            "\\.\"Mais... les autres machines fonctionnent.\n Il n'y a aucun problème.\"",
+            "\\.\"Pourtant... les autres machines fonctionnent.\n Il n'y a aucun problème.\"",
             "\\.\"Mais... les autres machines fonctionnent !\n Tout va bien !\"",
             "\\.\"Attends un peu... Les autres machines fonctionnent\n toujours. Pas de problème.\"",
             "\\.\\C[4](Donc, seules les images de vidéosurveillance\n ont disparu...?)"
@@ -37493,7 +37493,21 @@
             "\"Quelle fonction souhaitez-vous ?\"",
             "\"Le rideau est actuellement \\C[2]\\V[999]\\C[0].\n Que comptez-vous faire ?\"",
             "\\C[4](Non... Si je l'ouvre, il y a un risque que\n Keiji soit attaqué par Maple...)",
-            "\"C'est déjà ouvert !\""
+            "\"C'est déjà ouvert !\"",
+            "\"C'est déjà fermé !\"",
+            "\"Grâce à ça... Maple ne pourra pas\n entrer dans le cimetière.\"",
+            "\\.\"Ça garantira la sécurité de Keiji.\"",
+            "\"Le rideau a été fermé !\"",
+            "\"Vous pouvez gérer tous les cercueils\n en même temps. Qu'allez-vous faire ?\"",
+            "\\C[4](Je suis sûr de les avoir déjà ouverts...\n Je ne devrais plus y toucher.)"
+        ],
+        "88-6-choice": [
+            "Commandes du rideau\nCommandes des cercueils\nAnnuler",
+            "Ouvrir\nFermer\nAnnuler",
+            "Ouvrir\nAnnuler"
+        ],
+        "88-7-message": [
+            "\\C[3]L'écran affiche « Système de Contrôle des Cercueils »."
         ]
     },
     "map201": {
