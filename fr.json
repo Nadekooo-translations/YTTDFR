@@ -24648,7 +24648,7 @@
             "\\.\"Pardon... les gars...\"",
             "\"Hmph ! Vous réfléchissez à ce que vous avez fait ?\n Vous n'avez rien à répondre ?\"",
             "\\.\\C[3]La colère de Maple s'est un peu apaisée.",
-            "\"T-Tu comprends ce qu'on veut dire, Maple...?\"",
+            "\"T-Tu comprends notre point de vue, Maple...?\"",
             "\"*snif*... Juste un peu... mais... mais...\"",
             "\"Hmph ! Vous réfléchissez à ce que vous avez fait ?\n Vous n'avez rien à répondre ?\"",
             "\\.\\C[3]La colère de Maple s'est un peu apaisée.",
@@ -25666,7 +25666,7 @@
             "\"J'ai trouvé ! Des imitations de joueur de baseball !\n J'vais la faire marrer à coup de home run !\""
         ],
         "1495-0-message": [
-            "\"Dans des moments comme ceux-là, le mieux,\n c'est de se taire et d'écouter !\""
+            "\"Dans des moments comme ça, le mieux,\n c'est de se taire et d'écouter !\""
         ],
         "1496-0-message": [
             "\"Hmph ! Pensez un peu à ce qu'elle ressent,\n bande d'imbéciles ! Ça fera bonne impression\n de vous taire et d'écouter !\""
@@ -25693,7 +25693,7 @@
         ],
         "1505-0-message": [
             "\"Se... récon... cilier...?\"",
-            "\"Oui... On est vraiment désolés\n de t'avoir fait un truc aussi méchant...\"",
+            "\"Oui... On est vraiment désolés de t'avoir\n fait quelque chose d'aussi méchant...\"",
             "\\.\"Mais... on a juste besoin de la carte d'identité !\n C'est pour sauver la vie de Keiji...!\"",
             "\"D'accord, Sara.\"",
             "\\.\"Tu me le rendras plus tard, n'est-ce pas ?\n J'aurais dû te faire confiance...\"",
@@ -25711,7 +25711,7 @@
             "\\.\\C[3]La tristesse de Maple s'est intensifiée.",
             "\\C[4](Ça ne marche pas ! Je suppose que nous n'avons pas\n assez de bonne volonté pour nous réconcilier...!)",
             "\"Se... récon... cilier...?\"",
-            "\"On t'a fait un truc vraiment horrible...\n On veut s'excuser... Désolés...\"",
+            "\"On t'a fait un truc vraiment horrible...\n On veut s'excuser... Pardonne-nous...\"",
             "\\.\"Mais, écoute ! On a besoin de cette carte d'identité !\n Il y a cette personne, Keiji, dont la vie est en jeu !\"",
             "\"D'accord, Anzu.\"",
             "\\.\"Vous me la rendrez plus tard, pas vrai ?\n J'aurais dû vous faire confiance...\"",
@@ -25861,7 +25861,7 @@
         "1508-0-message": [
             "\"*snif, snif*... Tu m'offres ça ? Merci...\"",
             "\\.\\C[3]La tristesse de Maple s'est un peu atténuée.",
-            "\"Je te rends ça.\n S'il te plaît, sers-t'en pour essuyer tes larmes.\"",
+            "\"Je te le rends.\n S'il te plaît, sers-t'en pour essuyer tes larmes.\"",
             "\\.\"Kanna... a aussi beaucoup pleuré jusqu'à maintenant...\"",
             "\"Tu es si gentille, Kanna... Je t'aime...\n Tellement gentille...\"",
             "\"*snif, snif*... Tu m'offres ça ? Merci...\"",
@@ -36582,7 +36582,7 @@
             "\\.\\C[4](C'est juste trop cruel...)",
             "\\.\\C[4](En y réfléchissant bien...\n c'est la pire issue possible.)",
             "\\.\\C[4](Qui pourrait voir une chose pareille\n et avoir la volonté de résister...?)",
-            "\\.\\C[4](Surtout quand celui qui meurt dans la vidéo...\n c'est toi-même.)",
+            "\\.\\C[4](Surtout quand celui qui meurt dans la vidéo...\n c'est vous-même.)",
             "\\.\"C'est si stupide...\"",
             "\\.\"Tu vas... dire que tu vas les aider...\n même en sachant ça...?\"",
             "\\.\"... Eh bien...\"",
@@ -36597,7 +36597,7 @@
             "\\.\"Ça devrait... mettre... fin... à sa... frénésie...\"",
             "\\.\\C[4](Je le savais... Il est à bout.)",
             "\\.\\C[4](Mais...)",
-            "\\.\\C[4](Et pourtant, Kurumada est toujours en vie...)",
+            "\\.\\C[4](Kurumada est toujours en vie...)",
             "\\.\\C[4](Qu'est-ce que je dois faire...?)",
             "\\.\"... Allez, on y va.\n Il faut qu'on rende la carte d'identité !\"",
             "\\.\"Hah... Ça me dit bien...\"",
@@ -37508,6 +37508,14 @@
         ],
         "88-7-message": [
             "\\C[3]L'écran affiche « Système de Contrôle des Cercueils »."
+        ],
+        "92-1-message": [
+            "\"Kanna va tout faire pour trouver\n un moyen de réparer M. Kurumada...!\"",
+            "\\.\"Alors... aidez Keiji, Q-taro et Mai,\n s'il vous plaît...!\"",
+            "\\.\"... Tch...\""
+        ],
+        "78-1-message": [
+            "\"Éloignez... c'te morveuse... loin de moi, bon sang...\""
         ]
     },
     "map201": {
@@ -43477,7 +43485,7 @@
             "\"Oh là là là là...\"",
             "\\C[3]Maple se mit à pleurer.",
             "\\.\"Personne ne me comprend... C'est tellement cruel...\n Tellement cruel...\"",
-            "\"On... on comprendra !\n Croyez-nous, madame Maple !\"",
+            "\"On... on comprendra !\n Croyez-nous, Mme Maple !\"",
             "\"Pfff... C'est vraiment pénible...\"",
             "\\C[3]Maple se mit à rire.",
             "\\.\"Hihi, hihihiii.\n J'ai un cadeau génial pour vous, hihi...\"",
