@@ -14391,7 +14391,7 @@
             "\\.\"Tout va bien ?! Et Gin, aussi...!\"",
             "\\C[6]\"Euh... Allô ? Vous me recevez...?\"",
             "\"\\N[4]...?!\"",
-            "\\C[6]\"Désooolé ! Le piège des vestiaires, là...\n C’était pour une exécution, en fait...\"",
+            "\\C[6]\"Désooolé ! Le piège des casiers, là...\n C’était pour une exécution, en fait...\"",
             "\\.\\C[6]\"Je n’avais pas prévu de m’en servir,\n mais on dirait qu'il a dysfonctionné.\"",
             "\\.\\C[6]\"J’ai fait au plus vite pour l’arrêter, mais...\n Est-ce qu'ils sont tous les deux sains et saufs ?\"",
             "\"Gin... s'est évanoui...\"",
@@ -35738,7 +35738,7 @@
             "\\.\"...\""
         ],
         "106-3-message": [
-            "\"Les vestiaires... celui du milieu, à gauche...\n Le mot de passe, c'est 1620...\"",
+            "\"La salle des casiers... celui du milieu, à gauche...\n Le mot de passe, c'est 1620...\"",
             null,
             null,
             null,
@@ -35770,7 +35770,7 @@
             null,
             null,
             null,
-            "\"Dans les vestiaires...\n vérifie... \\C[2]celui du milieu, à gauche\\C[0]...\"",
+            "\"Dans la salle des casiers...\n vérifie... \\C[2]celui du milieu, à gauche\\C[0]...\"",
             "\\.\"Le mot de passe... est 1620...\"",
             null,
             "\\.\\SP[12]\"...\n ...\n ...\"",
@@ -35782,7 +35782,7 @@
             null,
             null,
             "\\.\"...\"",
-            "\\.\"Allons... aux vestiaires.\n Il faut qu'on trouve quelque chose !\""
+            "\\.\"Allons... à la salle des casiers.\n Il faut qu'on trouve quelque chose !\""
         ],
         "106-4-message": [
             null,
@@ -35881,7 +35881,7 @@
         ],
         "89-1-message": [
             "\\C[3]Une peinture représentant un paysage.",
-            "\\.\\C[4](Je crois qu’il y a aussi une peinture\n d’une école dans les vestiaires...)",
+            "\\.\\C[4](Je crois qu’il y a aussi une peinture\n d’une école dans la salle des casiers...)",
             "\"Trop haut pour vérifier... Qu'est-ce qu'on fait ?\"",
             "\\.\\C[4](Hmm...)",
             "\"Trouvons quelque chose sur lequel on peut monter...\n Tiens, il y a ces canapés, juste ici.\"",
@@ -36202,7 +36202,7 @@
     },
     "map198": {
         "62-1-message": [
-            "\\C[3]Quand je suis arrivé aux vestiaires,\n j'ai aperçu quelque chose avant même d'y entrer.",
+            "\\C[3]Quand je suis arrivé à la salle des casiers,\n j'ai aperçu quelque chose avant même d'y entrer.",
             null,
             null,
             null,
@@ -36230,8 +36230,8 @@
             null,
             null,
             null,
-            "\"Ils s'en sont pris à Reko, qui était\n seule dans les vestiaires...!\"",
-            "\"Ils s'en sont pris à Alice, qui était\n seule dans les vestiaires...!\"",
+            "\"Ils s'en sont pris à Reko, qui était\n seule dans la salle des casiers...!\"",
+            "\"Ils s'en sont pris à Alice, qui était\n seul dans la salle des casiers...!\"",
             null,
             null,
             null,
@@ -36366,7 +36366,7 @@
         ],
         "2-1-message": [
             "\\.\"...!\"",
-            "\\.\"C'est des vestiaires, miaou ?\"",
+            "\\.\"C'est une salle des casiers, miaou ?\"",
             "\\.\"C'est louche, c't'endroit, j'vous l'dis...\"",
             "\\.\"... Sois prudente lorsque tu cherches par ici, Sara.\"",
             "\\.\"Hein...? D-D'accord !\""
@@ -37245,7 +37245,7 @@
         ],
         "89-5-message": [
             "\\sw[324]\"Je vais voir s'il y a un moyen de\n contrôler l'ascenseur depuis l'ordinateur.\"\\sw[325]",
-            "\\.\\sw[324]\"Allez chercher le chargeur dans les vestiaires !\"\\sw[325]",
+            "\\.\\sw[324]\"Allez chercher le chargeur dans la salle des casiers !\"\\sw[325]",
             "\\sw[324]\"Tout le monde est prêt...? Écoutez...\"\\sw[325]",
             "\\.\\sw[324]\"Il... y a un moyen de garder Kurumada en vie.\"\\sw[325]",
             "\\.\"Quoi...!!\"",
@@ -37271,18 +37271,19 @@
             "\\.\\sw[324]\"Hiiii... Je plaisantais, bien sûr !\"\\sw[325]",
             "\\.\\sw[324]\"Il y a un \\C[2]chargeur\\C[0]...\n quelque part à cet étage.\"\\sw[325]\\.",
             "\\.\"On a cherché partout et\n on n'a jamais rien trouvé de tel, miaou !!\"",
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            "\"Et dans les vestiaires, alors ?\"",
-            null,
-            "\\.\"Non, pas la pièce.\n Je veux dire \\C[2]ce qu'il y a dans les casiers\\C[0].\""
+            "\\.\\sw[324]\"E-Euhhh...? Bizarre...\n Y a-t-il un endroit où vous\n n'avez pas encore cherché ?\"\\sw[325]",
+            "\\.\"Quelque part où on n'a pas encore cherché...\"",
+            "\"Dans le commissariat, peut-être ?\"",
+            "\\.\"On a regardé, mais il n'y avait rien...\"",
+            "\"Dans la salle de classe, peut-être ?\"",
+            "\\.\"Je suis presque sûr qu'on a fouillé tous les recoins...\"",
+            "\"Dans la bibliothèque, peut-être ?\"",
+            "\\.\"Tu crois vraiment qu'ils auraient encore de la\n place pour fourrer des tours de passe-passe\n là-dedans, miaou ?\"",
+            "\\.\\C[4](C'est vrai... Il y avait cet Obstructeur.\n Et ces bibliothèques qui se transformaient...\n Ça fait déjà beaucoup.)",
+            "\"Dans la salle des casiers, peut-être ?\"",
+            "\\.\"C'est petit, alors on a vite fini de chercher...\"",
+            "\\.\"Non, pas la pièce elle-même.\n Je veux dire \\C[2]ce qu'il y a dans les casiers\\C[0].\"",
+            "\\.\"On pouvait pas vérifier sans les déverrouiller, ouaf...\""
         ],
         "89-7-message": [
             null,
@@ -37490,7 +37491,7 @@
             "C’étaient de belles photos\n... Où est la vraie carte d’identité ?"
         ],
         "89-5-choice": [
-            "Au poste de police\nÀ la salle de classe\nÀ la bibliothèque\nDans les vestiaires"
+            "Dans le poste de police\nDans la salle de classe\nDans la bibliothèque\nDans la salle des casiers"
         ],
         "88-5-choice": [
             "Commandes du rideau\nCommandes des cercueils\nAnnuler",
@@ -37874,7 +37875,7 @@
             null,
             null,
             null,
-            "\"Les vestiaires, à l'étage du dessous !\n Dépêchez-vous...!!\""
+            "\"La salle des casiers, à l'étage du dessous !\n Dépêchez-vous...!!\""
         ],
         "3-1-message": [
             "\"Salut, Sara. J'ai une bonne nouvelle.\"",
