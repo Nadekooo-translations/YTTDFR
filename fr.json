@@ -37283,7 +37283,8 @@
             "\"Dans la salle des casiers, peut-être ?\"",
             "\\.\"C'est petit, alors on a vite fini de chercher...\"",
             "\\.\"Non, pas la pièce elle-même.\n Je veux dire \\C[2]ce qu'il y a dans les casiers\\C[0].\"",
-            "\\.\"On pouvait pas vérifier sans les déverrouiller, ouaf...\""
+            "\\.\"On pouvait pas vérifier sans les déverrouiller, ouaf...\"",
+            "\\sw[324]\"Attendez, vous pourriez peut-être\n les ouvrir, en fait...!\"\\sw[325]"
         ],
         "89-7-message": [
             null,
